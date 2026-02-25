@@ -2,8 +2,6 @@
 
 > An interactive Power BI dashboard analyzing sales performance, revenue trends, and customer behavior across the Brazilian e-commerce platform **Olist** (2016–2018).
 
-![Dashboard Preview](list_Sales_Dashboard.png)
-
 ---
 
 ## 🔍 Overview
